@@ -1,0 +1,4 @@
+grid_id,ab_fname,ab_lname,dt_fname,dt_lname,mean_depth_m,area_km2,date_adopted,iho_sea_name
+841656bffffffff,John,Doe,,,"3,689","1,812",11/30/2026,Bering Sea
+85ba686bfffffff,Nate,Van Damme,,,2919,279,11/30/2026,South Pacific Ocean
+863b25997ffffff,Lindsay,Holladay,,,3783,36,11/30/2026,North Atlantic Ocean
