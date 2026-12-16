@@ -9,6 +9,6 @@ GISPR Final Presentation.pptx
 
 VanDamme_GISPR_FinalProject.ipynb
 # Assets Used
-  ArcGIS Pro
-  ArcPy
+  ArcGIS Pro,
+  ArcPy,
   Python
